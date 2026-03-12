@@ -40,7 +40,7 @@ Install the dependencies and devDependencies to run the test.
 Clone the repository
 
 ```bash
-git clone https://github.com/JayKishoreDuvvuri/Playwright-ReacJS-TypeScript.git
+git clone https://github.com/mb744/Playwright-ReacJS-TypeScript.git
 ```
  
 Install dependencies
